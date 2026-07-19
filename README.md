@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### Java/Kotlin Backend Engineer | 
+### Java/Kotlin Backend Engineer
 
 Backend developer who enjoys understanding how systems work under the hood. I like designing scalable services, investigating performance bottlenecks, and making technical decisions that support product goals. 
 I keep a personal knowledge base in Obsidian and Zotero to continuously improve my engineering skills.
