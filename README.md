@@ -19,6 +19,34 @@ I keep a personal knowledge base in Obsidian and Zotero to continuously improve 
 
 ### 🌱 Currently
 
+- Studying distributed systems and System Design
+- Exploring PostgreSQL and database performance
+- Deepening knowledge of JVM and concurrency
+- Building backend projects with Java & Kotlin
+
+---
+### 📂 Projects
+
+#### 🐘 Where Postgres Ends
+Research project exploring PostgreSQL internals, storage engine behavior, TOAST, indexing, and performance characteristics through reproducible benchmarks.
+
+**Tech:** PostgreSQL · Java · Kotlin · Python · Docker · Gatling
+
+- Storage engine experiments
+- Performance benchmarking
+- Query analysis
+- Visualization of benchmark results
+
+#### 🔎 Search Index Manager
+Production-style search index management service built with Spring Boot and Kotlin.
+
+**Tech:** Spring Boot · Kotlin · PostgreSQL · Kafka · MinIO · Docker Compose · Testcontainers · Prometheus · Grafana
+
+- Index versioning and lifecycle management
+- Asynchronous processing with Kafka
+- S3-compatible storage via MinIO
+- Monitoring with Micrometer + Prometheus + Grafana
+
 ---
 
 ### 📫 Let's Connect
@@ -28,10 +56,6 @@ I keep a personal knowledge base in Obsidian and Zotero to continuously improve 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/izenkyt) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/https://github.com/johndoe)
 
 </div>
-
----
-
----
 
 ---
 
