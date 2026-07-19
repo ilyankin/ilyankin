@@ -27,7 +27,7 @@ I keep a personal knowledge base in Obsidian and Zotero to continuously improve 
 ---
 ### 📂 Projects
 
-#### 🐘 Where Postgres Ends
+#### 🐘 [Where Postgres Ends](https://github.com/ilyankin/where-postgres-ends)
 Research project exploring PostgreSQL internals, storage engine behavior, TOAST, indexing, and performance characteristics through reproducible benchmarks.
 
 **Tech:** PostgreSQL · Java · Kotlin · Python · Docker · Gatling
@@ -37,7 +37,7 @@ Research project exploring PostgreSQL internals, storage engine behavior, TOAST,
 - Query analysis
 - Visualization of benchmark results
 
-#### 🔎 Search Index Manager
+#### 🔎 [Search Index Manager](https://github.com/ilyankin/search-index-manager)
 Production-style search index management service built with Spring Boot and Kotlin.
 
 **Tech:** Spring Boot · Kotlin · PostgreSQL · Kafka · MinIO · Docker Compose · Testcontainers · Prometheus · Grafana
