@@ -37,6 +37,18 @@ Research project exploring PostgreSQL internals, storage engine behavior, TOAST,
 - Query analysis
 - Visualization of benchmark results
 
+#### 🔍 [Zotero RAG](https://github.com/ilyankin?tab=repositories)
+
+Hybrid retrieval-augmented Q&A over a personal Zotero library, exposed as both a CLI and an MCP server for Claude Code — so "which book explained cold vs hot streams?" is a search, not a re-read.
+
+Tech: Python · ChromaDB · Gemini/OpenAI · BM25 · HyDE · FastMCP · pytest · GitHub Actions
+
+- Hybrid semantic + BM25 keyword search, fused via Reciprocal Rank Fusion
+- HyDE (Hypothetical Document Embeddings) for higher-recall semantic retrieval
+- Parent–child chunking: precise embedded chunks, full-page context at answer time
+- Incremental indexing — only new/changed files are re-embedded
+- 100% recall@10 on a measured hybrid+HyDE eval, vs. 92–96% for either method alone
+
 #### 🔎 [Search Index Manager](https://github.com/ilyankin/search-index-manager)
 Production-style search index management service built with Spring Boot and Kotlin.
 
