@@ -37,7 +37,7 @@ Research project exploring PostgreSQL internals, storage engine behavior, TOAST,
 - Query analysis
 - Visualization of benchmark results
 
-#### 🔍 [Zotero RAG](https://github.com/ilyankin?tab=repositories)
+#### 🔍 [Zotero RAG](https://github.com/ilyankin/zotero-rag)
 
 Hybrid retrieval-augmented Q&A over a personal Zotero library, exposed as both a CLI and an MCP server for Claude Code — so "which book explained cold vs hot streams?" is a search, not a re-read.
 
