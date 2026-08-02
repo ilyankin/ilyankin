@@ -1,71 +1,95 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=200&section=header&text=Usmankin%20Ilia&fontSize=50&fontColor=fff&animation=fadeIn)
+# ![Header](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,12,19\&height=200\&section=header\&text=Usmankin%20Ilia\&fontSize=50\&fontColor=fff\&animation=fadeIn)
 
 <div align="center">
 
-### Java/Kotlin Backend Engineer
+## Java / Kotlin Backend Engineer
 
-Backend developer who enjoys understanding how systems work under the hood. I like designing scalable services, investigating performance bottlenecks, and making technical decisions that support product goals. 
-I keep a personal knowledge base in Obsidian and Zotero to continuously improve my engineering skills.
+I build backend systems, libraries, and developer tooling with a focus on clean API design, distributed systems, and performance.
+
+Interested in JVM internals, PostgreSQL, asynchronous architectures, and open-source development.
 
 </div>
 
 ---
 
-### 💻 Tech Stack
+# ⭐ Featured Project
 
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-333?style=for-the-badge&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-333?style=for-the-badge&logo=hibernate&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-333?style=for-the-badge&logo=kafka&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/ElasticSearch-333?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-333?style=for-the-badge&logo=rabbitmq&logoColor=white)
+## 🚨 [kotlin-rfc9457](https://github.com/ilyankin/kotlin-rfc9457)
+
+Production-ready Kotlin Multiplatform implementation of **RFC 9457 (Problem Details for HTTP APIs)** with first-class support for Ktor and extensible integrations.
+
+**Tech:** Kotlin Multiplatform · Ktor · kotlinx.serialization · RFC 9457 · Gradle
+
+* Kotlin-first API for RFC 9457 Problem Details
+* Multiplatform core (JVM / Android / Native / JS)
+* Ktor integration for automatic exception handling
+* Extensible architecture for custom serializers and frameworks
+* Inspired by Spring's Problem Details support while remaining idiomatic for Kotlin
 
 ---
 
-### 🌱 Currently
+# 💻 Tech Stack
 
-- Studying distributed systems and System Design
-- Exploring PostgreSQL and database performance
-- Deepening knowledge of JVM and concurrency
-- Building backend projects with Java & Kotlin
+Java • Kotlin • Spring Boot • Ktor • Hibernate • PostgreSQL • Redis • MongoDB • Kafka • RabbitMQ • Elasticsearch • Docker • Kubernetes
 
 ---
-### 📂 Projects
 
-#### 🐘 [Where Postgres Ends](https://github.com/ilyankin/where-postgres-ends)
-Research project exploring PostgreSQL internals, storage engine behavior, TOAST, indexing, and performance characteristics through reproducible benchmarks.
+# 🌱 Currently
+
+* Designing reusable Kotlin libraries
+* Studying distributed systems and System Design
+* Exploring PostgreSQL internals and performance
+* Deepening knowledge of JVM and concurrency
+
+---
+
+# 📂 Other Projects
+
+## 🐘 [Where Postgres Ends](https://github.com/ilyankin/where-postgres-ends)
+
+Research project exploring PostgreSQL internals through reproducible experiments and benchmarks.
 
 **Tech:** PostgreSQL · Java · Kotlin · Python · Docker · Gatling
 
-- Storage engine experiments
-- Performance benchmarking
-- Query analysis
-- Visualization of benchmark results
+* Storage engine experiments
+* Query planner analysis
+* Indexing research
+* Benchmark visualization
 
-#### 🔍 [Zotero RAG](https://github.com/ilyankin/zotero-rag)
+---
 
-Hybrid retrieval-augmented Q&A over a personal Zotero library, exposed as both a CLI and an MCP server for Claude Code — so "which book explained cold vs hot streams?" is a search, not a re-read.
+## 🔎 [Search Index Manager](https://github.com/ilyankin/search-index-manager)
 
-Tech: Python · ChromaDB · Gemini/OpenAI · BM25 · HyDE · FastMCP · pytest · GitHub Actions
-
-- Hybrid semantic + BM25 keyword search, fused via Reciprocal Rank Fusion
-- HyDE (Hypothetical Document Embeddings) for higher-recall semantic retrieval
-- Parent–child chunking: precise embedded chunks, full-page context at answer time
-- Incremental indexing — only new/changed files are re-embedded
-- 100% recall@10 on a measured hybrid+HyDE eval, vs. 92–96% for either method alone
-
-#### 🔎 [Search Index Manager](https://github.com/ilyankin/search-index-manager)
 Production-style search index management service built with Spring Boot and Kotlin.
 
-**Tech:** Spring Boot · Kotlin · PostgreSQL · Kafka · MinIO · Docker Compose · Testcontainers · Prometheus · Grafana
+**Tech:** Spring Boot · Kotlin · PostgreSQL · Kafka · MinIO · Docker Compose · Testcontainers
 
-- Index versioning and lifecycle management
-- Asynchronous processing with Kafka
-- S3-compatible storage via MinIO
-- Monitoring with Micrometer + Prometheus + Grafana
+* Index versioning
+* Kafka-based asynchronous processing
+* S3-compatible storage
+* Observability with Micrometer, Prometheus and Grafana
 
 ---
 
-### 📫 Let's Connect
+## 🔍 [Zotero RAG](https://github.com/ilyankin/zotero-rag)
+
+Hybrid Retrieval-Augmented Generation over a personal Zotero library.
+
+**Tech:** Python · ChromaDB · BM25 · HyDE · FastMCP
+
+* Hybrid semantic + keyword retrieval
+* Parent-child chunking
+* Incremental indexing
+* MCP server for Claude Code
+
+---
+
+# 📫 Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/izenkyt) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilyankin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/izenkyt)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ilyankin)
 
 </div>
 
@@ -73,8 +97,8 @@ Production-style search index management service built with Spring Boot and Kotl
 
 <div align="center">
 
-⚡ I'm learning japanese language | 日本語を勉強しています
+🇯🇵 Learning Japanese | 日本語を勉強しています
 
 </div>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,12,19\&height=100\&section=footer)
