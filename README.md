@@ -30,7 +30,7 @@ Production-ready Kotlin Multiplatform implementation of **RFC 9457 (Problem Deta
 
 # 💻 Tech Stack
 
-Java • Kotlin • Spring Boot • Ktor • Hibernate • PostgreSQL • Redis • MongoDB • Kafka • RabbitMQ • Elasticsearch • Docker • Kubernetes
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-333?style=for-the-badge&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-333?style=for-the-badge&logo=hibernate&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-333?style=for-the-badge&logo=kafka&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/ElasticSearch-333?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-333?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
 ---
 
